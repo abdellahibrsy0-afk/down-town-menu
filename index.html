@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Down Town Restaurant | Digital Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="logo-wrap">
+      <img src="logo.jpeg" alt="Down Town Restaurant Logo" class="logo">
+    </div>
+    <p class="tagline">Digital Menu</p>
+    <h1>Down Town Restaurant</h1>
+    <p class="subtitle">منيو رقمي تجريبي بتصميم احترافي قابل للتعديل</p>
+  </header>
+
+  <nav class="tabs" aria-label="Menu categories">
+    <button class="tab active" data-category="breakfast">الإفطار</button>
+    <button class="tab" data-category="main">الأطباق الرئيسية</button>
+    <button class="tab" data-category="pizza">بيتزا</button>
+    <button class="tab" data-category="drinks">المشروبات</button>
+    <button class="tab" data-category="dessert">الحلويات</button>
+  </nav>
+
+  <main class="container">
+    <section class="category active" id="breakfast">
+      <div class="section-head">
+        <span>01</span>
+        <h2>الإفطار</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><img src="images/breakfast.svg" alt="فطور داون تاون"><div class="content"><h3>فطور داون تاون</h3><p>طبق إفطار متنوع مع جبن، زيتون، بيض، خضار وخبز طازج.</p><strong>180 TL</strong></div></article>
+        <article class="card"><img src="images/manakish.svg" alt="مناقيش جبنة"><div class="content"><h3>مناقيش جبنة</h3><p>عجينة طازجة مع جبنة ذائبة ونكهة خفيفة.</p><strong>85 TL</strong></div></article>
+        <article class="card"><img src="images/eggs.svg" alt="بيض عيون"><div class="content"><h3>بيض عيون</h3><p>بيض طازج يقدم مع خبز وسلطة صغيرة.</p><strong>70 TL</strong></div></article>
+      </div>
+    </section>
+
+    <section class="category" id="main">
+      <div class="section-head">
+        <span>02</span>
+        <h2>الأطباق الرئيسية</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><img src="images/burger.svg" alt="برغر لحم"><div class="content"><h3>برغر لحم</h3><p>لحم مشوي، خس، طماطم، صوص خاص وبطاطس جانبية.</p><strong>210 TL</strong></div></article>
+        <article class="card"><img src="images/crispy.svg" alt="دجاج كرسبي"><div class="content"><h3>دجاج كرسبي</h3><p>قطع دجاج مقرمشة تقدم مع بطاطس وصوص خاص.</p><strong>190 TL</strong></div></article>
+        <article class="card"><img src="images/shawarma.svg" alt="شاورما دجاج"><div class="content"><h3>شاورما دجاج</h3><p>شاورما دجاج بتتبيلة خاصة، تقدم كسندويتش أو طبق.</p><strong>160 TL</strong></div></article>
+      </div>
+    </section>
+
+    <section class="category" id="pizza">
+      <div class="section-head">
+        <span>03</span>
+        <h2>بيتزا</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><img src="images/margherita.svg" alt="بيتزا مارجريتا"><div class="content"><h3>بيتزا مارجريتا</h3><p>جبنة موزاريلا، صوص طماطم، ريحان، عجينة طازجة.</p><strong>170 TL</strong></div></article>
+        <article class="card"><img src="images/chicken-pizza.svg" alt="بيتزا دجاج"><div class="content"><h3>بيتزا دجاج</h3><p>دجاج، فلفل، جبنة موزاريلا وصوص خاص.</p><strong>210 TL</strong></div></article>
+        <article class="card"><img src="images/veggie-pizza.svg" alt="بيتزا خضار"><div class="content"><h3>بيتزا خضار</h3><p>خضار موسمية، زيتون، فلفل، ذرة وجبنة.</p><strong>185 TL</strong></div></article>
+      </div>
+    </section>
+
+    <section class="category" id="drinks">
+      <div class="section-head">
+        <span>04</span>
+        <h2>المشروبات</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><img src="images/turkish-coffee.svg" alt="قهوة تركية"><div class="content"><h3>قهوة تركية</h3><p>قهوة تركية أصلية بنكهة قوية.</p><strong>55 TL</strong></div></article>
+        <article class="card"><img src="images/latte.svg" alt="لاتيه"><div class="content"><h3>لاتيه</h3><p>قهوة بالحليب برغوة ناعمة.</p><strong>85 TL</strong></div></article>
+        <article class="card"><img src="images/orange.svg" alt="عصير برتقال"><div class="content"><h3>عصير برتقال</h3><p>عصير طبيعي طازج ومنعش.</p><strong>75 TL</strong></div></article>
+      </div>
+    </section>
+
+    <section class="category" id="dessert">
+      <div class="section-head">
+        <span>05</span>
+        <h2>الحلويات</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><img src="images/cheesecake.svg" alt="تشيز كيك"><div class="content"><h3>تشيز كيك</h3><p>تشيز كيك كريمي مع صوص فراولة.</p><strong>120 TL</strong></div></article>
+        <article class="card"><img src="images/chocolate.svg" alt="كيك شوكولاتة"><div class="content"><h3>كيك شوكولاتة</h3><p>قطعة كيك غنية بالشوكولاتة.</p><strong>115 TL</strong></div></article>
+        <article class="card"><img src="images/waffle.svg" alt="وافل"><div class="content"><h3>وافل</h3><p>وافل مع فواكه وصوص شوكولاتة.</p><strong>140 TL</strong></div></article>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp" href="https://wa.me/905000000000" target="_blank" rel="noopener">
+    اطلب عبر واتساب
+  </a>
+
+  <footer>
+    <p>Down Town Restaurant © Digital Menu</p>
+    <p class="small">الأسعار والصور والمنتجات تجريبية وقابلة للتعديل</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
